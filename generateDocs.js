@@ -531,7 +531,7 @@ function buildMemorandum(d) {
     blank(20),
     p([r('Subject to easements, restrictions, and reservations of former instruments of record, if any. Subject to general taxes for '), r(yr.toString(), {bold:true}), r(' payable in '), r((yr+1).toString(), {bold:true}), r(' and thereafter.')]),
     blank(20),
-    p([r('The undersigned further certify that said Agreement contains an acknowledgment by Buyer of Buyer\u2019s Special Warranty Deed reconveying the above described real estate to Seller, authorizing reliance by third parties upon said deed, if recorded, as conclusive evidence of the cancellation of said Agreement and reconveyance of all of Buyer\u2019s then interest in said real estate to Seller.')]),
+    p([r('This memorandum is recorded to give notice of said Agreement. It does not change the terms of said Agreement, and said Agreement controls if the two differ.')]),
     blank(30),
     hRule(),
     blank(20),
